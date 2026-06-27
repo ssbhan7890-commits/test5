@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عمارت ۵ دری | دکوراسیون داخلی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">
+        <img src="logo.png" alt="عمارت ۵ دری" />
+      </div>
+      <div class="preloader-bar"><div class="preloader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Header -->
+  <header id="header">
+    <div class="header-inner">
+      <div class="logo">
+        <img src="logo.png" alt="عمارت ۵ دری" />
+      </div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero">خانه</a>
+        <a href="#products">محصولات</a>
+        <a href="#categories">دسته‌بندی</a>
+        <a href="#about">درباره ما</a>
+        <a href="#contact">تماس</a>
+      </nav>
+      <div class="header-actions">
+        <div class="visit-badge" id="visitBadge">
+          <span class="visit-icon">👁</span>
+          <span id="visitCount">0</span>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="منو">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav-close" id="mobileNavClose">✕</button>
+    <nav>
+      <a href="#hero" class="mobile-link">خانه</a>
+      <a href="#products" class="mobile-link">محصولات</a>
+      <a href="#categories" class="mobile-link">دسته‌بندی</a>
+      <a href="#about" class="mobile-link">درباره ما</a>
+      <a href="#contact" class="mobile-link">تماس</a>
+    </nav>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="hero-orb orb1"></div>
+      <div class="hero-orb orb2"></div>
+      <div class="hero-orb orb3"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-dot"></span>
+        دکوراسیون داخلی لاکچری
+        <span class="eyebrow-dot"></span>
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line">عمارت</span>
+        <span class="title-accent">۵ دری</span>
+      </h1>
+      <p class="hero-subtitle">
+        تبدیل فضای خانه شما به شاهکاری از زیبایی و اصالت<br />
+        با بهترین محصولات دکوراسیون داخلی
+      </p>
+      <div class="hero-cta">
+        <a href="#products" class="btn-primary">مشاهده محصولات</a>
+        <a href="#contact" class="btn-ghost">تماس با ما</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">+۵۰۰</span>
+          <span class="stat-label">پروژه موفق</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">+۱۰</span>
+          <span class="stat-label">سال تجربه</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">۱۰۰٪</span>
+          <span class="stat-label">رضایت مشتری</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>اسکرول کنید</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- Categories Strip -->
+  <section id="categories" class="categories-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">دسته‌بندی‌ها</div>
+        <h2 class="section-title">محصولات ما</h2>
+        <p class="section-desc">از کاغذ دیواری‌های اکسکلوسیو تا پرده‌های لاکچری، هر آنچه نیاز دارید</p>
+      </div>
+      <div class="categories-grid">
+        <div class="cat-card" data-cat="کاغذ دیواری" onclick="filterByCategory('کاغذ دیواری')">
+          <div class="cat-icon">🏠</div>
+          <h3>کاغذ دیواری</h3>
+          <p>طرح‌های منحصر به فرد برای هر سلیقه</p>
+          <span class="cat-arrow">←</span>
+        </div>
+        <div class="cat-card" data-cat="پرده" onclick="filterByCategory('پرده')">
+          <div class="cat-icon">🪟</div>
+          <h3>پرده</h3>
+          <p>پرده‌های مجلل و زیبا برای هر فضا</p>
+          <span class="cat-arrow">←</span>
+        </div>
+        <div class="cat-card" data-cat="قرنیز" onclick="filterByCategory('قرنیز')">
+          <div class="cat-icon">✨</div>
+          <h3>قرنیز</h3>
+          <p>قرنیزهای باکیفیت و متنوع</p>
+          <span class="cat-arrow">←</span>
+        </div>
+        <div class="cat-card" data-cat="تی وی وال" onclick="filterByCategory('تی وی وال')">
+          <div class="cat-icon">📺</div>
+          <h3>تی وی وال</h3>
+          <p>دیوارهای تلویزیون با طراحی مدرن</p>
+          <span class="cat-arrow">←</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="products-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">گالری محصولات</div>
+        <h2 class="section-title">جدیدترین محصولات</h2>
+        <p class="section-desc">کلکسیون انتخابی از بهترین محصولات دکوراسیون داخلی</p>
+      </div>
+
+      <!-- Search & Filter -->
+      <div class="products-toolbar">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="جستجو در محصولات..." />
+        </div>
+        <div class="filter-chips">
+          <button class="chip active" data-filter="all" onclick="filterByCategory('all')">همه</button>
+          <button class="chip" data-filter="کاغذ دیواری" onclick="filterByCategory('کاغذ دیواری')">کاغذ دیواری</button>
+          <button class="chip" data-filter="پرده" onclick="filterByCategory('پرده')">پرده</button>
+          <button class="chip" data-filter="قرنیز" onclick="filterByCategory('قرنیز')">قرنیز</button>
+          <button class="chip" data-filter="تی وی وال" onclick="filterByCategory('تی وی وال')">تی وی وال</button>
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Products injected by JS -->
+      </div>
+
+      <div class="empty-state" id="emptyState" style="display:none">
+        <div class="empty-icon">🔍</div>
+        <h3>محصولی یافت نشد</h3>
+        <p>جستجوی دیگری را امتحان کنید</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="about-inner">
+        <div class="about-visual">
+          <div class="about-img-frame">
+            <img src="logo.png" alt="عمارت ۵ دری" class="about-logo-big" />
+          </div>
+          <div class="about-badge">
+            <span class="badge-num">+۱۰</span>
+            <span class="badge-txt">سال تجربه</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="section-tag">درباره ما</div>
+          <h2>داستان عمارت ۵ دری</h2>
+          <p>
+            عمارت ۵ دری با بیش از یک دهه تجربه در حوزه دکوراسیون داخلی، یکی از معتبرترین مراکز تامین محصولات لاکچری دکوراسیون در یزد است.
+          </p>
+          <p>
+            ما با ارائه بهترین برندهای جهانی در زمینه کاغذ دیواری، پرده، قرنیز و تی‌وی‌وال، رویای خانه ایده‌آل شما را به واقعیت تبدیل می‌کنیم.
+          </p>
+          <div class="about-features">
+            <div class="feature-item">
+              <span class="feature-icon">🏆</span>
+              <div>
+                <strong>کیفیت تضمین‌شده</strong>
+                <p>تمامی محصولات با گارانتی اصالت</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">🚚</span>
+              <div>
+                <strong>تحویل سریع</strong>
+                <p>ارسال به سراسر ایران</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">💬</span>
+              <div>
+                <strong>مشاوره رایگان</strong>
+                <p>راهنمایی توسط متخصصان</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">ارتباط با ما</div>
+        <h2 class="section-title">تماس بگیرید</h2>
+        <p class="section-desc">برای مشاوره رایگان و سفارش با ما در ارتباط باشید</p>
+      </div>
+      <div class="contact-cards">
+        <a href="tel:09140904541" class="contact-card">
+          <div class="cc-icon phone-icon">📞</div>
+          <h3>تلفن</h3>
+          <p dir="ltr">09140904541</p>
+          <span class="cc-cta">تماس بگیرید</span>
+        </a>
+        <a href="https://eitaa.com/emarat_5dari" target="_blank" class="contact-card eitaa">
+          <div class="cc-icon">✉️</div>
+          <h3>ایتا</h3>
+          <p>emarat_5dari@</p>
+          <span class="cc-cta">پیام دهید</span>
+        </a>
+        <div class="contact-card address-card">
+          <div class="cc-icon">📍</div>
+          <h3>آدرس</h3>
+          <p>یزد، بلوار مدرس، خیابان امام حسن مجتبی، بعد از پارک بزرگ شهر، نبش کوچه پیام</p>
+          <span class="cc-cta">مسیریابی</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <img src="logo.png" alt="عمارت ۵ دری" />
+        <p>تبدیل فضای خانه شما به شاهکاری از زیبایی</p>
+      </div>
+      <div class="footer-links">
+        <h4>لینک‌های سریع</h4>
+        <a href="#hero">خانه</a>
+        <a href="#products">محصولات</a>
+        <a href="#about">درباره ما</a>
+        <a href="#contact">تماس</a>
+        <a href="admin.html">پنل مدیریت</a>
+      </div>
+      <div class="footer-cats">
+        <h4>دسته‌بندی‌ها</h4>
+        <a href="#" onclick="filterByCategory('کاغذ دیواری')">کاغذ دیواری</a>
+        <a href="#" onclick="filterByCategory('پرده')">پرده</a>
+        <a href="#" onclick="filterByCategory('قرنیز')">قرنیز</a>
+        <a href="#" onclick="filterByCategory('تی وی وال')">تی وی وال</a>
+      </div>
+      <div class="footer-contact">
+        <h4>تماس</h4>
+        <p dir="ltr">09140904541</p>
+        <p>ایتا: emarat_5dari@</p>
+        <p>یزد، بلوار مدرس</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© ۱۴۰۳ عمارت ۵ دری — تمامی حقوق محفوظ است</p>
+    </div>
+  </footer>
+
+  <!-- Product Modal -->
+  <div class="modal-overlay" id="productModal">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-img-wrap">
+        <img id="modalImg" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <span class="modal-cat" id="modalCat"></span>
+        <h2 id="modalName"></h2>
+        <p id="modalDesc"></p>
+        <div class="modal-price" id="modalPrice"></div>
+        <a href="tel:09140904541" class="btn-primary modal-cta">📞 تماس برای سفارش</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
